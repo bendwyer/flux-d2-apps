@@ -221,7 +221,7 @@ spec:
         mutexes:
           - name: scratch-pvc
       container:
-        image: ghcr.io/bendwyer/containers/epub2cbz:2.1@sha256:1a14871b8d2dbbca7ca7ee26fdb588ec4de42d3a04c4c33710c55a470baa10df
+        image: ghcr.io/bendwyer/containers/epub2cbz:2.1@sha256:7c33c04876316e6e679bf705d52ad1751eee72169645600d59a669b70689bd05
         command: ["python3", "/app/epub2cbz.py"]
         args:
           - --input-dir
