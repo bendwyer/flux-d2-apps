@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: tailscale-exit-nodes
-          image: ghcr.io/bendwyer/containers/tailscale-exit-nodes:1.2.1@sha256:d03dc3340d73bb9060cc8307694302f0a9af13a4c0d8d98a9d612464cfe80c6a
+          image: ghcr.io/bendwyer/containers/tailscale-exit-nodes:1.2.1@sha256:f404f28a963b50f54b69758d7d4f487375f90b6355067108d6ad0196869fff97
           ports:
             - containerPort: 8080
           env:
