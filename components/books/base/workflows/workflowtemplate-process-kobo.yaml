@@ -299,7 +299,7 @@ spec:
         mutexes:
           - name: scratch-pvc
       container:
-        image: ghcr.io/bendwyer/containers/comics-metadata-agent:0.3.19@sha256:68a2563f51e86edc8b1ee33ea2257e6624156e718ce7054c73077e459bb8cf0f
+        image: ghcr.io/bendwyer/containers/comics-metadata-agent:0.3.19@sha256:24b48ba5a066853ce96a0f7fd97ec690572da8852fd0310957cdca371abf71d0
         command: ["sh", "-c"]
         env:
           - name: HOME
