@@ -204,7 +204,7 @@ spec:
                 app:
                   image:
                     repository: ghcr.io/bendwyer/containers/valheim-server
-                    tag: "1.1.1@sha256:16f799ebf16d51d195a704ecd76e631dd905b9340042c9337cc0115ad1e62ab4"
+                    tag: "1.2@sha256:40e7875c68eb6752eea05bd9c07103f861c30517518e23d085e2820297f80ef4"
                     pullPolicy: IfNotPresent
                   securityContext:
                     allowPrivilegeEscalation: false
