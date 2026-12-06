@@ -172,6 +172,9 @@ spec:
         namespace: valheim
       spec:
         interval: 1h
+        # Recreate waits out the old pod's 300s save window before the new one
+        # starts, which alone can outlast Helm's 5m default.
+        timeout: 15m
         chartRef:
           kind: OCIRepository
           name: app-template
