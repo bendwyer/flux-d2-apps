@@ -35,7 +35,7 @@ spec:
 
     - name: metadata
       container:
-        image: ghcr.io/bendwyer/containers/ebook-metadata:2.0.2@sha256:694fb8901bc0d33957bce2e74626dfe0732f4db7092788c2cd46b5d80850a5f9
+        image: ghcr.io/bendwyer/containers/ebook-metadata:2.0.2@sha256:ab6a347974c7f983338fe681ea41bc6f179eb84517a0e460d3bd7023e06ac291
         args:
           - --input-dir
           - /books/sources/project-gutenberg
