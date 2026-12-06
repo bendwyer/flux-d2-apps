@@ -403,7 +403,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/humble-sorter:1.0.0@sha256:380ae37400af7deb59f6b65de883089095e2d01e38749cf265e4fb6b239f0eec
+        image: ghcr.io/bendwyer/containers/humble-sorter:1.0.0@sha256:b96e256b7060c2a7eb5d3909cdaa88b6f93cab87dbcc8c96e9d56e52ed787b61
         command: ["python", "-B", "/app/humble_sorter.py"]
         args:
           - --bundle-dir
