@@ -254,7 +254,7 @@ spec:
         mutexes:
           - name: scratch-pvc
       container:
-        image: ghcr.io/bendwyer/containers/ebook-metadata:2.0.2@sha256:0f050541b9d38059cfec730dfb861e24a11dd341961139c63e20784f8ecdc1b4
+        image: ghcr.io/bendwyer/containers/ebook-metadata:2.0.2@sha256:65e7f37464fbb963dddb9de166b202e29caa5779f5f627f793a1a7c9d0f6ed76
         args:
           - --input-dir
           - /scratch/sources/kobo
