@@ -164,7 +164,7 @@ spec:
     # UUID to `book get`.
     - name: sync
       container:
-        image: ghcr.io/subdavis/kobodl:0.14.1@sha256:e14620749d11909a76b10878679625b1418c672e2668679d3fbf9d4a5c9a6e8f
+        image: ghcr.io/subdavis/kobodl:0.14.2@sha256:02269cdd42c895c5101902585ae06202ef4b8ab9be933b9107388953461b7351
         command: ["sh", "-c"]
         args:
           - |
