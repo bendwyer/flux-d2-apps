@@ -807,7 +807,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/ebook-metadata:2.0.2@sha256:c22d40c3e2704fe21c8954c50f874ed9b0e59ca61281fe7ee3da2a58041d9b1d
+        image: ghcr.io/bendwyer/containers/ebook-metadata:2.0.2@sha256:db1e6393b3208734ad0b14bb83f2796d2782dcae3cd39b8049230ade377a822d
         command: ["sh", "-c"]
         env:
           - name: BUNDLE_NAME
