@@ -444,7 +444,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/kcc:13.0.4@sha256:a5a10a1f13856d8ca01be8d9d5d6cae6fc5d18446d47913c733178fb3db4d44b
+        image: ghcr.io/bendwyer/containers/kcc:13.0.4@sha256:9235c19496adc125460e0d7dfcf8000f70485095b525643311e91d2e3526cd46
         command: ["sh", "-c"]
         env:
           - name: BUNDLE_NAME
@@ -517,7 +517,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/kcc:13.0.4@sha256:a5a10a1f13856d8ca01be8d9d5d6cae6fc5d18446d47913c733178fb3db4d44b
+        image: ghcr.io/bendwyer/containers/kcc:13.0.4@sha256:9235c19496adc125460e0d7dfcf8000f70485095b525643311e91d2e3526cd46
         command: ["sh", "-c"]
         env:
           - name: BUNDLE_NAME
