@@ -608,7 +608,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/comics-metadata-agent:0.3.19@sha256:186a095e56aed08730c37bc4d02717d8e57af0a4efe7daf00ecc303fc4c0be7a
+        image: ghcr.io/bendwyer/containers/comics-metadata-agent:0.3.19@sha256:c672fb6f62ddbc79de51a140919ce62bc9ba79238d6486593f8063383c7ec80e
         command: ["sh", "-c"]
         env:
           - name: HOME
@@ -706,7 +706,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/comics-metadata-agent:0.3.19@sha256:186a095e56aed08730c37bc4d02717d8e57af0a4efe7daf00ecc303fc4c0be7a
+        image: ghcr.io/bendwyer/containers/comics-metadata-agent:0.3.19@sha256:c672fb6f62ddbc79de51a140919ce62bc9ba79238d6486593f8063383c7ec80e
         command: ["sh", "-c"]
         env:
           - name: HOME
