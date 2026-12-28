@@ -185,7 +185,7 @@ spec:
         parameters:
           - name: bundle_key
       container:
-        image: ghcr.io/bendwyer/containers/humble-cli:0.23.2@sha256:c99d407efae1801cddab7806f53d76bfeec7a9a1b5df680c9c16d8e701290323
+        image: ghcr.io/bendwyer/containers/humble-cli:2.0.3@sha256:4deab6a978213d6e1c444b8382f2e6fcb1a39f2c6579c4f0758bcc4a5252218c
         command: ["sh", "-c"]
         args:
           - |
@@ -311,7 +311,7 @@ spec:
           persistentVolumeClaim:
             claimName: "{{inputs.parameters.pvc_name}}"
       container:
-        image: ghcr.io/bendwyer/containers/humble-cli:0.23.2@sha256:c99d407efae1801cddab7806f53d76bfeec7a9a1b5df680c9c16d8e701290323
+        image: ghcr.io/bendwyer/containers/humble-cli:2.0.3@sha256:4deab6a978213d6e1c444b8382f2e6fcb1a39f2c6579c4f0758bcc4a5252218c
         command: ["sh", "-c"]
         args:
           - |
